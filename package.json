@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@astrojs/react": "^4.4.2",
+    "@cloudfour/simple-svg-placeholder": "^1.1.0",
     "@fontsource-variable/work-sans": "^5.2.8",
     "@hcaptcha/react-hcaptcha": "^1.12.0",
     "@jsquash/webp": "^1.5.0",
@@ -45,6 +46,7 @@
     "@fontsource-variable/playfair-display": "^5.2.5",
     "@fontsource-variable/source-sans-3": "^5.2.7",
     "@icons-pack/react-simple-icons": "^12.7.0",
+    "@types/cloudfour__simple-svg-placeholder": "^1.1.2",
     "eslint": "^9.28.0",
     "eslint-plugin-react": "^7.37.5",
     "globals": "^16.2.0",

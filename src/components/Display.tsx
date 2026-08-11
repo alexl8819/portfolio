@@ -1,6 +1,7 @@
 import { memo, useEffect, useState, type FC, } from 'react';
 import dayjs from 'dayjs';
 import * as Comlink from 'comlink';
+import simpleSvgPlaceholder from '@cloudfour/simple-svg-placeholder';
 
 import assetLoader from '../asset';
 import imageProcessor from '../proxy';
@@ -109,12 +110,20 @@ const ScreenshotDisplay: FC<ScreenshotDisplayProps> = ({ owner, repo }) => {
                 mobileScreenshot ? <source srcSet={mobileScreenshot} media='(max-width: 1279px)' /> : null
             }
             <img
-                src={`https://placehold.co/225x200?text=${repo}`}
+                src={createPlaceholder(repo)}
                 alt={repo}
                 className="w-full h-full object-top object-cover"
             />
         </picture>
     );
+}
+
+function createPlaceholder (text: string) {
+    return simpleSvgPlaceholder({
+        text,
+        fontSize: 12,
+        dataUri: true
+    });
 }
 
 export default memo(ScreenshotDisplay);
