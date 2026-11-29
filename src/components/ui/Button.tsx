@@ -3,7 +3,8 @@ import { Button as AriaButton, Link, type PressEvent } from 'react-aria-componen
 
 export enum VariantType {
     Outline = 'outline',
-    Ghost = 'ghost'
+    Ghost = 'ghost',
+    Text = 'text'
 }
 
 type ButtonType = 'submit' | 'button';
