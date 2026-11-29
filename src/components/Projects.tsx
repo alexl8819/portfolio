@@ -126,7 +126,7 @@ const Projects: FC<ProjectProps> = ({ owner, repositories, anchor }) => {
 				<p className='mb-8 text-md text-zinc-600 dark:text-stone-400 font-light text-center'>Projects are considered works in progress and may experience downtime</p>
             	<div className="flex flex-col-reverse xl:flex-col relative group py-3">
 					{loaded && instanceRef.current && (
-							<div className={`${!showHover ? 'hidden' : 'group-hover:flex'} xl:hidden -mt-3 flex-col w-full justify-center items-center text-center pointer-events-none z-20`}>
+							<div className={`${!showHover || repositories.length < 2 ? 'hidden' : 'group-hover:flex'} xl:hidden -mt-3 flex-col w-full justify-center items-center text-center pointer-events-none z-20`}>
 								<span className='text-sm/relaxed opacity-70 underline underline-offset-4'>Swipe to see next card ⟶</span>
 							</div>
         			)}
