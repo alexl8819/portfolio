@@ -43,10 +43,16 @@ import {
     SiParrotsecurity,
     SiKalilinux,
     SiTryhackme,
-    SiHackthebox,
     SiKibana,
     SiOpnsense,
-    SiProxmox
+    SiProxmox,
+    SiCloudflare,
+    SiPypi,
+    SiCyberdefenders,
+    SiAbusedotch,
+    SiFedora,
+    SiMui,
+    SiClaude,
 } from '@icons-pack/react-simple-icons';
 import count from 'word-count';
 import { twMerge } from 'tailwind-merge';
@@ -128,6 +134,8 @@ export const getCommonIcon = (language: string) => {
             return SiSelenium;
         case 'bulma':
             return SiBulma;
+        case 'mui':
+            return SiMui;
         case 'bootstrap':
             return SiBootstrap;
         case 'tailwindcss':
@@ -162,6 +170,8 @@ export const getCommonIcon = (language: string) => {
             return SiVultr;
         case 'debian':
             return SiDebian;
+        case 'fedora':
+            return SiFedora;
         case 'splunk':
 	        return SiSplunk;
 	    case 'kibana':
@@ -180,12 +190,20 @@ export const getCommonIcon = (language: string) => {
 	        return SiKalilinux;
         case 'tryhackme':
             return SiTryhackme;
-        case 'hackthebox':
-            return SiHackthebox;
 	    case 'opnsense':
 	        return SiOpnsense;
 	    case 'proxmox':
 	        return SiProxmox;
+        case 'cloudflare':
+            return SiCloudflare;
+        case 'pypi':
+            return SiPypi;
+        case 'cyberdefenders':
+            return SiCyberdefenders;
+        case 'abusedotch':
+            return SiAbusedotch;
+        case 'claude':
+            return SiClaude;
 	    default:
             return null;
     }
