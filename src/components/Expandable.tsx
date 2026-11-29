@@ -15,8 +15,6 @@ const Expandable: FC<ExpandableProps> = ({ text }) => {
     useEffect(() => {
         const checkForOverflow = () => {
             if (textRef.current && textRef.current.scrollHeight > maxHeight) {
-                console.log(textRef.current.scrollHeight)
-                console.log(`text:${text.slice(0, 25)}`)
                 setExpanded(false);
                 setIsPerm(false);
             }

@@ -35,11 +35,8 @@ const CertificationListing: FC<CertificationListingProps> = ({ cert, index, sort
 	useEffect(() => {
 		const testExemption = () => {
 			if (window.innerHeight < 800) {
-				//console.log(`height: ${window.innerHeight}`);
-				console.log('is exempt')
 				setIsExempt(true);
 			}
-			console.log(`height: ${window.innerHeight}`);
 		}
 
 		window.addEventListener('resize', testExemption);
