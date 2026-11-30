@@ -53,6 +53,7 @@ import {
     SiFedora,
     SiMui,
     SiClaude,
+    SiN8n
 } from '@icons-pack/react-simple-icons';
 import count from 'word-count';
 import { twMerge } from 'tailwind-merge';
@@ -204,6 +205,8 @@ export const getCommonIcon = (language: string) => {
             return SiAbusedotch;
         case 'claude':
             return SiClaude;
+        case 'n8n':
+            return SiN8n;
 	    default:
             return null;
     }
